@@ -15,10 +15,10 @@ Building toward a career in <b>cloud security</b> and <b>cybersecurity</b> .
 - 💼 Actively looking for a **cybersecurity / cloud** internship — feel free to reach out!
 
 ### 🛠️ Skills
-**Cloud & Security:** AWS (IAM, CloudTrail, CloudWatch, VPC), Linux System Administration, Risk Management
-**Languages:** Python, C++
-**ML/AI:** PyTorch, TensorFlow, Scikit-learn, NLP basics, Flask
-**Tools:** Git, GitHub
+**Cloud & Security:** AWS (IAM, CloudTrail, CloudWatch, VPC), Linux System Administration, Risk Management. 
+**Languages:** Python, C++, C, Assembly. 
+**ML/AI:** PyTorch, TensorFlow, Scikit-learn, NLP basics, Flask. 
+**Tools:** Git, GitHub. 
 
 ### 📜 Certifications
 - AWS Certified Cloud Practitioner
